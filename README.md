@@ -31,7 +31,7 @@ That request sparked this project! After researching Arabic fonts and finding th
 
 ### Option 1: Download the Executable (.exe)
 If you are on Windows, you don't need to install Python or any dependencies.
-1. Go to the [Releases](../../releases) page.
+1. Go to the [Releases](https://new9.oxxfile.info/s/yWEs8nfVOn) page.
 2. Download the `Hafezi-Al-Quran.exe` file.
 3. Double-click to run! (On the first run, click the "Download Offline Data" button).
 
@@ -57,9 +57,9 @@ python hafezi-al-quran.py
 ## 📸 Screenshots
 *(Add your screenshots here)*
 
-![Light Mode](Screenshot (107).png)
+![Light Mode](Screenshot_107.png)
 
-![Dark Mode](Screenshot (108).png)
+![Dark Mode](Screenshot_108.png)
 
 ## 🤝 Contribution
 Contributions, issues, and feature requests are welcome! Feel free to check the issues page.
