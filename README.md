@@ -38,7 +38,31 @@ If you are on Windows, you don't need to install Python or any dependencies.
 ### Option 2: Run from Source
 If you want to run the Python script directly or contribute to the code:
 
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/yourusername/hafezi-al-quran.git](https://github.com/yourusername/hafezi-al-quran.git)
-   cd hafezi-al-quran
+**1. Clone the repository:**
+```bash
+git clone 
+```
+
+**2. Install the required dependencies:**
+```bash
+pip install PySide6 requests
+```
+
+**3. Run the application:**
+```bash
+python hafezi-al-quran.py
+```
+*(Note: Ensure the `Al Majeed Quranic Font Regular.ttf` file is in the root directory).*
+
+## 📸 Screenshots
+*(Add your screenshots here)*
+
+![Light Mode](Screenshot (107).png)
+
+![Dark Mode](Screenshot (108).png)
+
+## 🤝 Contribution
+Contributions, issues, and feature requests are welcome! Feel free to check the issues page.
+
+## 📄 License
+This project is open-source and free to use. May Allah accept this effort. Jazakallah Khairan!
